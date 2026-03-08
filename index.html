@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAGEQUIT DU NORD | Rejoins le Discord</title>
+  <meta name="description" content="RAGEQUIT DU NORD: serveur Discord gaming, vocal actif, bonne ambiance. Rejoins la gang.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://discord.com; frame-src https://discord.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Referrer-Policy" content="no-referrer">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body
+  data-invite="https://discord.gg/TON-LIEN-ILLIMITE"
+  data-fallback-online="8"
+  data-fallback-members="25"
+  data-force-members="25"
+>
+  <header class="hero" id="top">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <nav class="topbar">
+      <a class="brand-wrap" href="#top" aria-label="RAGEQUIT DU NORD">
+        <img class="site-logo logo-image" src="./assets/ragequit-logo.png" data-fallback-src="./assets/ragequit-logo.svg" alt="Logo RAGEQUIT DU NORD">
+        <span class="brand" id="serverBrand">RAGEQUIT DU NORD</span>
+      </a>
+      <a class="join-link" href="#" target="_blank" rel="noopener noreferrer">Rejoindre</a>
+    </nav>
+
+    <div class="hero-content reveal">
+      <img class="hero-logo logo-image" src="./assets/ragequit-logo.png" data-fallback-src="./assets/ragequit-logo.svg" alt="Embleme RAGEQUIT DU NORD">
+      <p class="eyebrow">Serveur Discord francophone</p>
+      <h1>La gang du nord qui joue fort.</h1>
+      <p class="intro">
+        Viens jaser, rager, jouer et rencontrer du monde motive:
+        Diablo 4, Rainbow Six, Helldivers, Minecraft, Marvel Rivals et plus.
+      </p>
+
+      <div class="hero-stats">
+        <article class="stat-box">
+          <p class="stat-label">Membres</p>
+          <p class="stat-value" id="memberTotal">25</p>
+        </article>
+        <article class="stat-box">
+          <p class="stat-label">En ligne</p>
+          <p class="stat-value" id="memberOnline">8</p>
+        </article>
+        <article class="stat-box stat-box-status">
+          <p class="stat-label">Etat</p>
+          <p class="stat-value stat-status" id="apiStatus">Stats prêtes</p>
+        </article>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary join-link" href="#" target="_blank" rel="noopener noreferrer">Entrer sur le serveur</a>
+        <button class="btn btn-secondary" id="copyLinkBtn" type="button">Copier le lien</button>
+      </div>
+      <p class="small-note">Invitation illimitée et qui n'expire pas.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section reveal">
+      <h2>Pourquoi rejoindre?</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Vocal actif</h3>
+          <p>Lobby, vocal rageur, vocal one game: il y a toujours quelqu'un pour game.</p>
+        </article>
+        <article class="card">
+          <h3>Multi-jeux</h3>
+          <p>Du tryhard au fun casual, on change de jeu selon l'humeur de la soirée.</p>
+        </article>
+        <article class="card">
+          <h3>Ambiance nordique</h3>
+          <p>Humour, respect et grosse énergie. Tu peux être toi-même, sans stress.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Aperçu du Discord</h2>
+      <div class="embed-grid">
+        <article class="embed-copy">
+          <p>
+            Tu veux voir le serveur avant de cliquer? Le widget Discord est juste à droite.
+            Tu peux checker les salons visibles et l'activité en direct.
+          </p>
+          <p class="small-note">
+            Si la zone reste vide, le widget est désactivé côté Discord. Le bouton rejoindre marche quand même.
+          </p>
+          <a class="btn btn-primary join-link" href="#" target="_blank" rel="noopener noreferrer">Rejoindre maintenant</a>
+        </article>
+        <div class="embed-wrap">
+          <iframe
+            id="discordWidget"
+            title="Widget Discord RAGEQUIT DU NORD"
+            src="about:blank"
+            loading="lazy"
+            allowtransparency="true"
+            frameborder="0"
+            referrerpolicy="no-referrer"
+            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+          ></iframe>
+          <div class="widget-fallback" id="widgetFallback">
+            Aperçu indisponible. Active le widget du serveur Discord, ou rejoins directement avec le bouton.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <h2>Règles simples</h2>
+      <ul class="rules">
+        <li>18 ans et plus (exceptions validées par l'admin).</li>
+        <li>Aucun racisme ni sexisme.</li>
+        <li>Respect obligatoire, même quand ça rage fort.</li>
+        <li>Problème? Contacte MISTEROPANDA en privé.</li>
+      </ul>
+    </section>
+
+    <section class="section reveal">
+      <h2>FAQ rapide</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Le lien expire-t-il?</summary>
+          <p>Non, ton invitation peut rester illimitée si elle est configurée ainsi dans Discord.</p>
+        </details>
+        <details>
+          <summary>Je suis nouveau, je commence où?</summary>
+          <p>Passe par le salon de règlement, puis viens en vocal Lobby pour dire salut.</p>
+        </details>
+        <details>
+          <summary>Il faut être ultra fort pour jouer avec vous?</summary>
+          <p>Pas du tout. On prend tout le monde: fun, chill, tryhard, débutant ou vétéran.</p>
+        </details>
+        <details>
+          <summary>Puis-je inviter des amis?</summary>
+          <p>Oui, tant qu'ils respectent les règles et l'ambiance du serveur.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section cta reveal">
+      <h2>Prêt à rejoindre RAGEQUIT DU NORD?</h2>
+      <p>Le prochain vocal commence avec ton entrée. Clique et viens faire du bruit avec nous.</p>
+      <a class="btn btn-primary btn-large join-link" href="#" target="_blank" rel="noopener noreferrer">Je rejoins maintenant</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>RAGEQUIT DU NORD | Discord communautaire gaming</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
